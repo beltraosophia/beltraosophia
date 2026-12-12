@@ -33,7 +33,7 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /></p>
 
-#### ✦ tech stack
+#### $ ls ./stack
 
 <sub>LANGUAGES</sub><br/>
 <img src="https://img.shields.io/badge/Python-21262d?style=flat&logo=python&logoColor=F89A7B" alt="Python" />
@@ -58,7 +58,7 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /></p>
 
-#### ✦ currently exploring
+#### $ ls ./exploring
 
 <img src="https://img.shields.io/badge/Node.js-261f36?style=flat&logo=nodedotjs&logoColor=D694C8" alt="Node.js" />
 <img src="https://img.shields.io/badge/AWS-261f36?style=flat&logo=icloud&logoColor=D694C8" alt="AWS" />
