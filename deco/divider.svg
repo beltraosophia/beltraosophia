@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="4" viewBox="0 0 800 4" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pastel" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#F89A7B" />
+      <stop offset="16.6%" stop-color="#F7C99B" />
+      <stop offset="33.3%" stop-color="#D6D6C4" />
+      <stop offset="50%" stop-color="#68B7D6" />
+      <stop offset="66.6%" stop-color="#7B99D6" />
+      <stop offset="83.3%" stop-color="#D694C8" />
+      <stop offset="100%" stop-color="#F89A7B" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="800 0" dur="8s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="4" rx="2" fill="url(#pastel)" />
+</svg>
