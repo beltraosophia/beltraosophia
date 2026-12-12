@@ -1,66 +1,75 @@
 <div align="center">
-  
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=6" width="16.6%" alt="" /></p>
 
-<pre>
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⡀⢢⣄⠀⢰⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣶⠀⣤⠈⣁⣘⣛⠳⠄⠃⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣤⡀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠣⠰⣦⡀⣿⣿⠟⠳⣄⠀⠆⠄⡲⠿⢿⡿⠋⠀⠀⠀⠀⢀⡠⠶⠛⠉⠁⠀⠀⠈⢣
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢿⣿⠘⣿⡇⢻⡇⠀⠀⠸⡆⠀⢀⡠⠖⠁⠀⠀⠀⠀⡠⠖⠉⠀⠀⠀⠀⠀⠀⠀⠀⢠
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⡢⢈⠳⢀⠻⣄⠀⠀⠁⠈⠀⠉⣿⡟⠃⡀⠐⠁⠀⠀⠀⠀⠀⢀⠖⠐⠀⠀⠀⡌
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣾⡋⠁⠀⢀⡀⠅⠈⢡⠀⠤⠶⠶⠚⢉⠄⠈⠀⠀⠀⠀⠀⠀⠀⠀⠘⣦⣀⢀⡠⠎⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠛⠛⠉⢁⠃⡜⢀⡇⡴⠺⣇⠠⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠁⠀⠀⠀
-⠀⣠⠶⠛⠛⠛⠲⠤⣄⠀⠀⠀⠀⠀⠀⠀⣾⣿⣷⠎⠀⠉⠉⡷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⣼⠃⠀⠀⠀⠀⠀⠀⠀⠑⢦⠀⠀⠀⠀⠀⠘⠋⠀⠀⠀⠀⢠⡇⠀⠀⠀⠀⠀⢀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⡇⠀⠀⣠⠖⢤⠀⠀⠀⠀⠀⠑⡄⠀⠀⠀⠀⠀⡆⢄⠀⢀⠎⠀⢀⠀⠐⠀⠁⠀⣀⣀⠀⠑⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⢣⠀⠀⠣⠀⠀⡆⠀⠀⠀⠀⠀⠘⡀⠀⠀⠀⠀⠈⢒⠕⠓⠒⠉⠀⠀⠀⠀⠀⠌⠀⠀⠃⢀⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠣⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⡠⠂⠡⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠒⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡠⠔⠁⢀⠔⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⢺⠀⠠⠐⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡃⡸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /></p>
+
+<p align="center">
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⡀⢢⣄⠀⢰⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣶⠀⣤⠈⣁⣘⣛⠳⠄⠃⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣤⡀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠣⠰⣦⡀⣿⣿⠟⠳⣄⠀⠆⠄⡲⠿⢿⡿⠋⠀⠀⠀⠀⢀⡠⠶⠛⠉⠁⠀⠀⠈⢣<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢿⣿⠘⣿⡇⢻⡇⠀⠀⠸⡆⠀⢀⡠⠖⠁⠀⠀⠀⠀⡠⠖⠉⠀⠀⠀⠀⠀⠀⠀⠀⢠<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⡢⢈⠳⢀⠻⣄⠀⠀⠁⠈⠀⠉⣿⡟⠃⡀⠐⠁⠀⠀⠀⠀⠀⢀⠖⠐⠀⠀⠀⡌<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣾⡋⠁⠀⢀⡀⠅⠈⢡⠀⠤⠶⠶⠚⢉⠄⠈⠀⠀⠀⠀⠀⠀⠀⠀⠘⣦⣀⢀⡠⠎⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠛⠛⠉⢁⠃⡜⢀⡇⡴⠺⣇⠠⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠁⠀⠀⠀<br/>
+⠀⣠⠶⠛⠛⠛⠲⠤⣄⠀⠀⠀⠀⠀⠀⠀⣾⣿⣷⠎⠀⠉⠉⡷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⣼⠃⠀⠀⠀⠀⠀⠀⠀⠑⢦⠀⠀⠀⠀⠀⠘⠋⠀⠀⠀⠀⢠⡇⠀⠀⠀⠀⠀⢀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⡇⠀⠀⣠⠖⢤⠀⠀⠀⠀⠀⠑⡄⠀⠀⠀⠀⠀⡆⢄⠀⢀⠎⠀⢀⠀⠐⠀⠁⠀⣀⣀⠀⠑⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⢣⠀⠀⠣⠀⠀⡆⠀⠀⠀⠀⠀⠘⡀⠀⠀⠀⠀⠈⢒⠕⠓⠒⠉⠀⠀⠀⠀⠀⠌⠀⠀⠃⢀⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠣⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⡠⠂⠡⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠒⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡠⠔⠁⢀⠔⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⢺⠀⠠⠐⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡃⡸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br/>
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+</p>
 
-𖣠 bsc in data science & ai @ ufpb 
+### $ whoami → sophia
+<sub>tech intern @ quero-quero · community team @ aws sbg</sub><br/>
+**bsc in data science & ai @ ufpb**
 
-</pre>
+<p>
+  <a href="https://beltraosophia.github.io/my-website/"><img src="https://img.shields.io/badge/my_website-21262d?style=flat&logo=googlechrome&logoColor=D694C8" alt="website" /></a>
+  <a href="https://linkedin.com/in/sophiabeltrao"><img src="https://img.shields.io/badge/in-linkedin-21262d?style=flat&labelColor=68B7D6" alt="linkedin" /></a>
+</p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=6" width="16.6%" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /></p>
 
-<pre>
-<b>⋆｡˚ ┈┈┈┈┈┈┈┈ ✦ stack ✦ ┈┈┈┈┈┈┈┈ ˚｡⋆</b>
+#### ✦ tech stack
 
-· linguagens ·
-<img src="https://img.shields.io/badge/python-30363d?style=flat-square&logo=python&logoColor=F89A7B" alt="python" /> <img src="https://img.shields.io/badge/sql-30363d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjg5QTdCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9zdmc%2B" alt="sql" /> <img src="https://img.shields.io/badge/javascript-30363d?style=flat-square&logo=javascript&logoColor=F89A7B" alt="javascript" />
+<sub>LANGUAGES</sub><br/>
+<img src="https://img.shields.io/badge/Python-21262d?style=flat&logo=python&logoColor=F89A7B" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-21262d?style=flat&logo=postgresql&logoColor=F89A7B" alt="SQL" />
+<img src="https://img.shields.io/badge/JavaScript-21262d?style=flat&logo=javascript&logoColor=F89A7B" alt="JavaScript" />
 
-· dados ·
-<img src="https://img.shields.io/badge/pandas-30363d?style=flat-square&logo=pandas&logoColor=F7C99B" alt="pandas" /> <img src="https://img.shields.io/badge/matplotlib-30363d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjdDOTlCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxOGgxOCIvPjxwYXRoIGQ9Ik03IDE1bDQtNSAzIDMgNS03Ii8%2BPC9zdmc%2B" alt="matplotlib" /> <img src="https://img.shields.io/badge/jupyter-30363d?style=flat-square&logo=jupyter&logoColor=F7C99B" alt="jupyter" /> <img src="https://img.shields.io/badge/postgresql-30363d?style=flat-square&logo=postgresql&logoColor=F7C99B" alt="postgresql" />
+<sub>DATA & ANALYTICS</sub><br/>
+<img src="https://img.shields.io/badge/Pandas-21262d?style=flat&logo=pandas&logoColor=F7C99B" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-21262d?style=flat&logo=plotly&logoColor=F7C99B" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Jupyter-21262d?style=flat&logo=jupyter&logoColor=F7C99B" alt="Jupyter" />
+<img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat&logo=postgresql&logoColor=F7C99B" alt="PostgreSQL" />
 
-· geoespacial ·
-<img src="https://img.shields.io/badge/openstreetmap-30363d?style=flat-square&logo=openstreetmap&logoColor=68B7D6" alt="openstreetmap" /> <img src="https://img.shields.io/badge/geojson-30363d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjhCN0Q2IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDIxcy03LTYuMi03LTExYTcgNyAwIDAxMTQgMGMwIDQuOC03IDExLTcgMTF6Ii8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMCIgcj0iMi41Ii8%2BPC9zdmc%2B" alt="geojson" />
+<sub>GEOSPATIAL</sub><br/>
+<img src="https://img.shields.io/badge/OpenStreetMap-21262d?style=flat&logo=openstreetmap&logoColor=68B7D6" alt="OpenStreetMap" />
+<img src="https://img.shields.io/badge/GeoJSON-21262d?style=flat&logo=leaflet&logoColor=68B7D6" alt="GeoJSON" />
 
-· web ·
-<img src="https://img.shields.io/badge/html-30363d?style=flat-square&logo=html5&logoColor=7B99D6" alt="html" /> <img src="https://img.shields.io/badge/css-30363d?style=flat-square&logo=css&logoColor=7B99D6" alt="css" />
+<sub>WEB & TOOLS</sub><br/>
+<img src="https://img.shields.io/badge/HTML-21262d?style=flat&logo=html5&logoColor=7B99D6" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-21262d?style=flat&logo=css&logoColor=7B99D6" alt="CSS" />
+<img src="https://img.shields.io/badge/Git-21262d?style=flat&logo=git&logoColor=D694C8" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-21262d?style=flat&logo=github&logoColor=D694C8" alt="GitHub" />
 
-· ferramentas ·
-<img src="https://img.shields.io/badge/git-30363d?style=flat-square&logo=git&logoColor=D694C8" alt="git" /> <img src="https://img.shields.io/badge/github-30363d?style=flat-square&logo=github&logoColor=D694C8" alt="github" />
-</pre>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=6" width="16.6%" alt="" /></p>
+#### ✦ currently exploring
 
-<pre>
-<b>⋆｡˚ ┈┈┈┈┈┈┈ ✦ estudando ✦ ┈┈┈┈┈┈┈ ˚｡⋆</b>
+<img src="https://img.shields.io/badge/Node.js-261f36?style=flat&logo=nodedotjs&logoColor=D694C8" alt="Node.js" />
+<img src="https://img.shields.io/badge/AWS-261f36?style=flat&logo=icloud&logoColor=D694C8" alt="AWS" />
+<img src="https://img.shields.io/badge/LLMs-261f36?style=flat&logo=openai&logoColor=D694C8" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-261f36?style=flat&logo=databricks&logoColor=D694C8" alt="RAG" />
 
-· web ·
-<img src="https://img.shields.io/badge/node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=7B99D6" alt="node.js" />
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /></p>
 
-· nuvem ·
-<img src="https://img.shields.io/badge/aws-21262d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDZENkM0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTYuNSAxOWE0LjUgNC41IDAgMDEtLjQtOC45OEE2IDYgMCAwMTE3LjcgOC42IDQuOCA0LjggMCAwMTE3LjUgMTl6Ii8%2BPC9zdmc%2B" alt="aws" />
+<sub>✿ 7°06'S 34°51'W ✿</sub>
 
-· ia ·
-<img src="https://img.shields.io/badge/llm-21262d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjg5QTdCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDNsMS44IDUuMkwxOSAxMGwtNS4yIDEuOEwxMiAxN2wtMS44LTUuMkw1IDEwbDUuMi0xLjh6Ii8%2BPHBhdGggZD0iTTE5IDE2djRNMTcgMThoNCIvPjwvc3ZnPg%3D%3D" alt="llm" /> <img src="https://img.shields.io/badge/rag-21262d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjg5QTdCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iNyIvPjxwYXRoIGQ9Ik0yMSAyMWwtNC4zLTQuMyIvPjwvc3ZnPg%3D%3D" alt="rag" />
-</pre>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=6" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=6" width="16.6%" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /></p>
 
 </div>
+
