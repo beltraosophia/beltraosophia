@@ -67,7 +67,9 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /></p>
 
-<sub>✿ 7°06'S 34°51'W ✿</sub>
+<a href="https://www.openstreetmap.org/?mlat=-7.1195&mlon=-34.8450#map=12/-7.1195/-34.8450">
+  <img src="./deco/coords.svg" alt="coded from 7°06'S 34°51'W" />
+</a>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=7B99D6&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D694C8&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F89A7B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=F7C99B&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=D6D6C4&width=200&height=4" width="16.6%" alt="" /><img src="https://capsule-render.vercel.app/api?type=rect&color=68B7D6&width=200&height=4" width="16.6%" alt="" /></p>
 
